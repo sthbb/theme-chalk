@@ -1,0 +1,69 @@
+:root{
+    --gap-xs:.25rem;
+    --gap-sm:.5rem;
+    --gap-base:.75rem;
+    --gap-md:1rem;
+    --gap-lg:1.25rem;
+    --borderColor:#e8e9eb;
+    --borders-width:1px;
+    --border-style-solid:solid;
+    --borders-radius:4px;
+    --base-font-size:14px;
+    --base-font-weight:400;
+    // --base-color:#151b26;
+    --base-padding:16px;
+    --base-background-color:#f7f8fa;
+    --base-background-color-white:#fff;
+    --animation-duration:.2s;
+    --base-disabled-color:#b8babf;
+    --collapse-icon-rotate:90deg;
+    --theme-bg-color:#fff; //切换背景  背景色变量 
+    --theme-color:#303133; //切换背景  颜色变量 
+    --theme-shadow-color:#ddd; //切换背景  shadow变量 
+    --theme-element-color:var(--el-color-primary);// element主题色变量
+}
+
+.c-common--vRight{
+    justify-content: flex-end;
+}
+.c-common--vCenter{
+    justify-content: center;
+}
+.c-common--vBetween{
+    justify-content: space-between;
+}
+.c-common--vLeft{
+    justify-content: flex-start;
+}
+
+.c-common--hTop{
+    align-items: flex-start;
+}
+.c-common--hMiddle{
+    align-items: center;
+}
+.c-common--hBottom{
+    align-items: flex-end;
+}
+.c-common--Between{
+    align-items: base;
+}
+.m-r-10{
+    margin-right: 10px;
+}
+.m-l-10{
+    margin-left: 10px;
+}
+.m-r-20{
+    margin-right: 20px;
+}
+.m-l-10{
+    margin-left: 10px;
+}
+.cursor-pointer{
+    cursor: pointer;
+}
+.flex-box{
+    display: flex;
+    align-items: center;
+}

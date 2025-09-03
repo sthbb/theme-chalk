@@ -1,0 +1,21 @@
+.c-page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.c-page-toolbar {
+  background: var(--theme-bg-color);
+  padding: 18px 0 0 18px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  :deep .el-form--inline .el-form-item {
+    margin-right: 18px;
+  }
+}
+.c-page-body {
+  background: var(--theme-bg-color);
+  padding: 18px;
+  border-radius: 4px;
+  flex: 1;
+  overflow: auto;
+}

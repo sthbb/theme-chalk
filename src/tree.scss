@@ -1,0 +1,29 @@
+.c-el-tree {
+  .line-box {
+    position: relative;
+    height: 100%;
+  }
+  .line {
+    width: 1px;
+    height: 100%;
+    background: #b8babf;
+    position: absolute;
+    top: 0;
+    left: -36px;
+  }
+  .custom-tree-node {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+    padding-right: 8px;
+  }
+
+  .cxd-Tree-item-icons {
+    vertical-align: top;
+    height: 1.5rem;
+    line-height: 1.5rem;
+    padding-right: 0.5rem;
+  }
+}

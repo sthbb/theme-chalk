@@ -1,0 +1,69 @@
+.contaion {
+  width: fit-content;
+  min-width: 50px;
+  max-width: 180px;
+  min-height: 25px;
+  display: inline-block;
+  box-sizing: border-box;
+  color: #ecedee;
+  font-size: 14px;
+  text-align: left;
+  padding: 0 5px;
+  border: 1px solid #dee0e4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+//用来将文字垂直居中在div中
+.baseClass {
+  line-height: 30px;
+  display: inline;
+}
+
+.tag-name {
+  width: 30px !important;
+  max-width: 110px;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+}
+
+.mode {
+  background-color: v-bind(
+    "modeBgColor[props.color] ? modeBgColor[props.color] : props.color"
+  );
+}
+
+//normal模式
+.normal {
+  background-color: v-bind(
+    "modeBgColor[props.color] ? modeBgColor[props.color] : props.color"
+  );
+  color: #ffffff;
+}
+
+//rounded模式
+.rounded {
+  border-radius: 12px;
+  background-color: #ffffff;
+  color: v-bind(
+    "modeBgColor[props.color] ? modeBgColor[props.color] : props.color"
+  );
+}
+
+//status模式
+.status {
+  color: #151b26;
+  background-color: #ffffff;
+  border: 0px;
+}
+
+/**
+**如果在status模式下 图标颜色就是color中对应的颜色
+**否则默认黑色
+ */
+.icon-color {
+  color: v-bind(
+    'dispalyMode == "status" ? (modeBgColor[props.color] ? modeBgColor[props.color] : props.color) : ""'
+  ); // color: v-bind('dispalyMode != "status" ? "#151b26" : (modeBgColor[props.color] ? modeBgColor[props.color] : props.color)')
+}

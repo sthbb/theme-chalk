@@ -1,0 +1,74 @@
+$header-height: 70px;
+$iconmenu-width: 25px;
+$tags-height: 36px;
+
+.c-app {
+  width: 100%;
+  height: 100%;
+}
+
+.c-header {
+  height: $header-height;
+  box-sizing: border-box; //border 内测不会影响 高度的设定
+  padding: 0 20px;
+  font-size: 22px;
+  letter-spacing: 2px;
+  display: flex;
+  justify-content: space-between;
+  color: var(--theme-color);
+  .c-header-fullscreen{
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+  }
+  .c-header-menu {
+    cursor: pointer;
+    width: $iconmenu-width;
+    height:$iconmenu-width;
+  }
+}
+
+.c-container {
+  height: calc(100% - #{$header-height});
+  display: flex;
+  align-items: center;
+}
+
+.c-sidebar {
+  height: 100%;
+  overflow-y: auto;
+  .c-menu{
+    height: 100%;
+  }
+}
+
+.c-sidebar::-webkit-scrollbar {
+  width: 0;
+}
+
+.c-main {
+  width: calc(100% - 200px);
+  height: 100%;
+  background-color: #f0f0f0;
+}
+
+.c-main-collapsed {
+  width: calc(100% - 64px);
+}
+
+.c-content-tags {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  padding-left: 5px;
+  padding-right: 5px;
+  height: $tags-height;
+  background-color: var(--theme-bg-color);
+  box-shadow: 0 5px 10px var(--theme-shadow-color);
+}
+
+.c-content-view {
+  padding: 12px;
+  box-sizing: border-box;
+  height: calc(100% - $tags-height);
+}

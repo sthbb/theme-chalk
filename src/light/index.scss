@@ -1,0 +1,20 @@
+html.light {
+  .c-header {
+    background-color: #242f42;
+    color: #fff;
+  }
+  .c-sidebar {
+    .c-menu{
+      background-color: #242f42;
+    }
+    .c-menu-item, .c-submenu > .el-sub-menu__title{
+      background-color: #242f42;
+      &:not([class*="is-active"]) {
+        color: #fff;
+      }
+      &:hover{
+        background-color: #18222c;
+      }
+    }
+  }
+}

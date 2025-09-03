@@ -1,0 +1,33 @@
+.c-panal {
+  border: 1px solid var(--borderColor);
+  margin: 20px;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  border-radius: var(--borders-radius);
+  .c-panal-header {
+    padding: 10px;
+    background: var(--base-background-color);
+    border-top-left-radius: var(--borders-radius);
+    border-top-right-radius: var(--borders-radius);
+  }
+  .c-panal-body {
+    padding: 10px;
+    padding-bottom: v-bind(footerHeight);
+  }
+  .c-panel-footer-wrap {
+    &.footer-fixed {
+      position: sticky;
+      bottom: 0;
+      background: #fff;
+    }
+    .c-panel-btn-toolbar {
+      padding: 10px;
+      border-top: 1px solid var(--borderColor);
+      display: flex;
+      justify-content: flex-end;
+    }
+    .c-panel-footer {
+      border-top: 1px solid var(--borderColor);
+      padding: 10px;
+    }
+  }
+}

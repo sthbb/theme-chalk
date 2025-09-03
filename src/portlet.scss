@@ -1,0 +1,42 @@
+.c-portlet {
+  border: 1px solid var(--borderColor);
+  &.no-header {
+    ::v-deep .c-tabs-title-box {
+      display: none;
+    }
+  }
+  &.no-divider {
+    ::v-deep .c-tabs-title-box {
+      &::before {
+        border-bottom: none;
+      }
+    }
+    ::v-deep .title-box {
+      border-bottom: none;
+    }
+  }
+  &.no-divider {
+    :deep .c-tabs-title-box {
+      &::before {
+        border-bottom: none;
+      }
+    }
+    :deep .title-box {
+      border-bottom: none;
+    }
+  }
+  &.no-divider {
+    :deep(.c-tabs-title-box) {
+        color: red;
+      &::before {
+        border-bottom: none;
+      }
+    }
+    :deep(.title-box) {
+      border-bottom: none;
+    }
+  }
+  .des {
+    color: var(--baseColor);
+  }
+}

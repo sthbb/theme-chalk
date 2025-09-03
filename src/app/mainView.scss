@@ -1,0 +1,17 @@
+.c-main-view{
+    // background: #fff;
+    // padding: 12px;
+    border-radius: 4px;
+    height: 100%;
+    box-sizing: border-box;
+    overflow-y: auto;
+    >div{
+      height: 100%;
+    }
+  }
+  .light .c-main-view {
+    color: black;
+  }
+  .dark .c-main-view {
+    color: white;
+  }

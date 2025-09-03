@@ -1,0 +1,12 @@
+.c-tags{
+    display: flex;
+    overflow-x: auto;
+    &::-webkit-scrollbar {
+      height: 4px;
+    }
+  
+    &::-webkit-scrollbar-thumb {
+      border-radius: 3px;
+      background: #c1c1c1;
+    }
+  }

@@ -1,0 +1,114 @@
+.c-timeline {
+  display: flex;
+  &.c-timeline-left {
+    justify-content: left;
+    .c-timeline-item {
+      flex-direction: row-reverse;
+    }
+  }
+  &.c-timeline-right {
+    justify-content: right;
+  }
+  &.c-timeline-alternate {
+    .c-timeline-item {
+      width: calc(50% + 12px);
+      margin-left: calc(50% - 12px);
+      &:nth-child(odd) {
+        flex-direction: row-reverse;
+        margin-left: 0;
+      }
+    }
+  }
+  &.c-timeline-vertical {
+    flex-direction: column;
+  }
+  &.c-timeline-horizontal {
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    .c-timeline-item {
+      flex-direction: column;
+      .c-timeline-item-axle {
+        flex-direction: row;
+        .c-timeline-item-line {
+          height: 2px;
+        }
+        .c-timeline-item-round {
+          margin-top: 0;
+        }
+      }
+    }
+  }
+  .c-timeline-item {
+    display: flex;
+    .c-timeline-item-axle {
+      flex: 0 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      .c-timeline-item-round {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        align-self: center;
+        margin-top: 6px;
+      }
+      .c-timeline-item-line {
+        flex: 1;
+        background: var(--base-background-color);
+        width: 2px;
+        align-self: center;
+      }
+      .c-timeline-item-icon {
+        width: 16px;
+        height: 16px;
+        align-self: center;
+        margin-top: 1px;
+        img {
+          max-width: 100%;
+          max-height: 100%;
+        }
+      }
+      // position: relative;
+      // .c-timeline-item-round{
+      //     position: absolute;
+      //     top: 6px;
+      //     left: 8px;
+      //     width: 8px;
+      //     height: 8px;
+      //     border-radius: 50%;
+      // }
+      // .c-timeline-item-line{
+      //     position: absolute;
+      //     top:18px;
+      //     left: 11px;
+      //     background: var(--base-background-color);
+      //     width: 2px;
+      // }
+      // .c-timeline-item-icon{
+      //     width: 16px;
+      //     height: 16px;
+      //     margin: 0 auto;
+      //     img{
+      //         max-width: 100%;
+      //         max-height: 100%;
+      //     }
+      // }
+    }
+    .c-timeline-item-content {
+      // flex: 1;
+      margin-bottom: 10px;
+      .c-timeline-item-time,
+      .c-timeline-item-title,
+      .c-timeline-item-text {
+        margin-bottom: 6px;
+      }
+      .c-timeline-item-text {
+        color: var(--el-color-primary);
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+      }
+    }
+  }
+}

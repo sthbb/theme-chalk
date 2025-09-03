@@ -1,0 +1,86 @@
+.c-grid-box {
+  display: flex;
+  flex-wrap: wrap;
+  flex: 1;
+  box-sizing: border-box;
+  > div {
+    box-sizing: border-box;
+  }
+}
+$grid-gap: (
+  Xs: --gap-xs,
+  Sm: --gap-sm,
+  Base: --gap-base,
+  Md: --gap-md,
+  Lg: --gap-md,
+);
+@each $gridKey, $gridValue in $grid-gap {
+  .c-grid--#{$gridKey} {
+    margin-left: calc(var(#{$gridValue}) * -0.5);
+    margin-right: calc(var(#{$gridValue}) * -0.5);
+  }
+}
+$grid-col: (
+  1: 8.3333333333%,
+  2: 16.6666666667%,
+  3: 25%,
+  4: 33.3333333333%,
+  5: 41.6666666667%,
+  6: 50%,
+  7: 58.3333333333%,
+  8: 66.6666666667%,
+  9: 75%,
+  10: 83.3333333333%,
+  11: 91.6666666667%,
+  12: 100%,
+);
+// 手机端 xs
+@media (max-width: 768px) {
+  @each $colKey, $colValue in $grid-col {
+    .c-grid-col--xs#{$colKey} {
+      flex: 0 0 $colValue;
+      max-width: $colValue;
+      min-height: 1px;
+    }
+  }
+}
+// 768-992 sm
+@media screen and (min-width: 768px) {
+  @each $colKey, $colValue in $grid-col {
+    .c-grid-col--sm#{$colKey} {
+      flex: 0 0 $colValue;
+      max-width: $colValue;
+      min-height: 1px;
+    }
+  }
+}
+// 992-1200 md
+@media screen and (min-width: 992px) {
+  @each $colKey, $colValue in $grid-col {
+    .c-grid-col--md#{$colKey} {
+      flex: 0 0 $colValue;
+      max-width: $colValue;
+      min-height: 1px;
+    }
+  }
+}
+// 1200-1920 lg
+@media screen and (min-width: 1200px) {
+  @each $colKey, $colValue in $grid-col {
+    .c-grid-col--lg#{$colKey} {
+      flex: 0 0 $colValue;
+      max-width: $colValue;
+      min-height: 1px;
+    }
+  }
+}
+// >1920 大屏 xl
+@media screen and (min-width: 1920px) {
+  @each $colKey, $colValue in $grid-col {
+    .c-grid-col--xl#{$colKey} {
+      flex: 0 0 $colValue;
+      max-width: $colValue;
+      min-height: 1px;
+    }
+  }
+}
